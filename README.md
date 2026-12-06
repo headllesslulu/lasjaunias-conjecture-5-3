@@ -28,16 +28,6 @@ satisfies the following conclusions:
 
 The proof applies to every admissible parameter triple.
 
-## Proof Method
-
-The argument combines:
-
-- Midpoint continuant symmetry.
-- Eigenvalue decomposition of continuant matrices.
-- Frobenius diagonalization.
-- Kummer root selection at infinity.
-- Eisenstein's criterion and Gauss's lemma.
-
 ## Repository Contents
 
 - [Lasjaunias53.pdf](Lasjaunias53.pdf):
